@@ -12,11 +12,11 @@ export default function Answer5() {
       <p>{t("chat.question5-4")}</p>
       <div className="mt-3 flex flex-col items-center gap-2">
         <img
-          src="/images/answers/cross-browsing-1.png"
+          src="/images/answers/cross-browsing-1.webp"
           alt="crossBrowsing_img"
           onClick={() => {
             setImageUrl(
-              "/images/answers/cross-browsing-1.png"
+              "/images/answers/cross-browsing-1.webp"
             );
             setOpenImagePreview(true);
           }}
@@ -52,11 +52,11 @@ export default function Answer5() {
       <p>{t("chat.question5-8")}</p>
       <div className="mt-3 flex flex-col items-center gap-2">
         <img
-          src="/images/answers/cross-browsing-2.png"
+          src="/images/answers/cross-browsing-2.webp"
           alt="crossBrowsing_img"
           onClick={() => {
             setImageUrl(
-              "/images/answers/cross-browsing-2.png"
+              "/images/answers/cross-browsing-2.webp"
             );
             setOpenImagePreview(true);
           }}

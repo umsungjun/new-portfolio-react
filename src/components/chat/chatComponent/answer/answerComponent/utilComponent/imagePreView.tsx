@@ -1,5 +1,6 @@
 import { useCallback, useEffect } from "react";
 import { useImagePreviewStore } from "../../../../../../store/useImagePreviewStore";
+import LoopVideo from "./loopVideo";
 
 export default function ImagePreView() {
   const { imageUrl, setOpenImagePreview, setImageUrl } = useImagePreviewStore();
@@ -30,11 +31,19 @@ export default function ImagePreView() {
       >
         <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
       </svg>
-      <img
-        src={imageUrl!}
-        alt="img_preview"
-        className="w-full object-contain rounded-lg"
-      />
+      {imageUrl?.endsWith(".mp4") ? (
+        <LoopVideo
+          src={imageUrl}
+          label="img_preview"
+          className="w-full object-contain rounded-lg"
+        />
+      ) : (
+        <img
+          src={imageUrl!}
+          alt="img_preview"
+          className="w-full object-contain rounded-lg"
+        />
+      )}
     </div>
   );
 }

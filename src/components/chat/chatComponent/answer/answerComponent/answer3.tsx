@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import AnswerMark from "./utilComponent/answerMark";
 import QuestionMark from "./utilComponent/questionMark";
+import LoopVideo from "./utilComponent/loopVideo";
 import { useImagePreviewStore } from "../../../../../store/useImagePreviewStore";
 
 export default function Answer3() {
@@ -47,13 +48,11 @@ export default function Answer3() {
           </svg>
           {t("chat.answer3-16")}
         </a>
-        <img
-          src="/images/answers/search-blog.gif"
-          alt="search_blog"
+        <LoopVideo
+          src="/images/answers/search-blog.mp4"
+          label="search_blog"
           onClick={() => {
-            setImageUrl(
-              "/images/answers/search-blog.gif"
-            );
+            setImageUrl("/images/answers/search-blog.mp4");
             setOpenImagePreview(true);
           }}
         />

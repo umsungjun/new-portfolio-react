@@ -21,7 +21,7 @@ export default function Answer6() {
       </p>
       <ProjectComponent
         title="New Portfolio"
-        imgSrc="/images/answers/new-portfolio.gif"
+        clipSrc="/images/answers/new-portfolio.mp4"
         date="2024.05.19 ~ 2024.06.01"
         stack="React, TypeScript, Tailwind CSS, Zustand, react-i18next, Vite"
         desc={t("chat.question6.project5")}
@@ -30,7 +30,7 @@ export default function Answer6() {
       />
       <ProjectComponent
         title="Next Portfolio"
-        imgSrc="/images/answers/next-portfolio.gif"
+        clipSrc="/images/answers/next-portfolio.mp4"
         date="2023.06.01 ~ 2023.06.04"
         stack="NextJs, TypeScript, Tailwind CSS, BootStrapIcon, LottieFilesAnimation, Vite"
         desc={t("chat.question6.project4")}
@@ -47,7 +47,7 @@ export default function Answer6() {
       />
       <ProjectComponent
         title="Poketmon Master"
-        imgSrc="/images/answers/poketmon-master.gif"
+        clipSrc="/images/answers/poketmon-master.mp4"
         date="2023.03.13 ~ 2023.03.24"
         stack="React, TypeScript, Redux-Toolkit, Styled-component, Kakao SDK,Vite"
         desc={t("chat.question6.project2")}
@@ -56,7 +56,7 @@ export default function Answer6() {
       />
       <ProjectComponent
         title="ReactShop"
-        imgSrc="/images/answers/react-shop.gif"
+        clipSrc="/images/answers/react-shop.mp4"
         date="2023.03.02 ~ 2023.03.12"
         stack="React, TypeScript, Redux-Toolkit, Styled-component, Kakao SDK,Vite"
         desc={t("chat.question6.project1")}

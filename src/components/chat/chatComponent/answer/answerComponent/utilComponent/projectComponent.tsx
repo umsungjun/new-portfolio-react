@@ -1,9 +1,10 @@
 import { useTranslation } from "react-i18next";
+import LoopVideo from "./loopVideo";
 import VideoPlayer from "./videoPlayer";
 
 type ProjectComponent = {
   title: string;
-  imgSrc?: string;
+  clipSrc?: string;
   videoId?: string;
   date: string;
   stack: string;
@@ -15,7 +16,7 @@ type ProjectComponent = {
 export default function ProjectComponent({
   title,
   videoId,
-  imgSrc,
+  clipSrc,
   date,
   stack,
   desc,
@@ -26,11 +27,11 @@ export default function ProjectComponent({
 
   return (
     <div className="bg-blue-100 px-4 py-2 rounded-lg shadow-md">
-      {imgSrc && (
-        <img
+      {clipSrc && (
+        <LoopVideo
           className="mt-2 w-full border-solid border-black shadow-sm"
-          src={imgSrc}
-          alt="project_img"
+          src={clipSrc}
+          label="project_img"
         />
       )}
       {videoId && <VideoPlayer videoId={videoId} />}
